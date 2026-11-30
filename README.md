@@ -24,7 +24,6 @@ El proyecto decide si cada acción se permite o se bloquea, con dos paradigmas:
 | `prolog/agente.pl` | Modelo lógico: hechos, reglas y consultas de ejemplo |
 | `funcional/agente.js` | Modelo funcional: estado inmutable, acciones y pruebas |
 | `pruebas-prolog.html` | Las 9 consultas de prueba y sus resultados esperados |
-| `reporte/` | Reporte final y guía de funcionamiento del código (PDF) |
 
 ## Cómo ejecutar
 
