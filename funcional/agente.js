@@ -141,3 +141,9 @@ const flujoAgente = ejecutarSecuencia(estadoConPermisoBorrar, [
 
 console.table(flujoAgente.historial);
 console.log("Estado inicial original intacto:", estadoInicial.archivos.length === 4);
+
+/*
+console.log(despacharAccion(escribir, estadoInicial, "base_datos.db").resultado); // Éxito (tiene respaldo)
+console.log(despacharAccion(ejecutar, estadoInicial, "main.py").resultado);       // Error de Permiso
+console.log(despacharAccion(leer, estadoInicial, "noexiste.txt").resultado);      // Error
+*/
